@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-skill-linter"
+version = "0.1.0"
+description = "Lint agent skill files for structure, clarity, safety, and portability before you publish."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "zchstime" }]
+keywords = ['agent-skills', 'ai-agents', 'linter', 'developer-tools', 'security', 'claude-code']
+
+[project.scripts]
+skill-lint = "agent_skill_linter.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
